@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-16T13:01:55.414Z",
+  "atualizado_em": "2026-12-01T13:23:41.422Z",
   "semanas": [
     {
       "semana": "2026-10-05",
@@ -92,6 +92,22 @@
         "vencendo_30d": 8,
         "sem_uso_30d": 60,
         "vencidas_ativas": 2,
+        "sem_data_termino": 34,
+        "duplicados": 3,
+        "influenciadoras_ativas": 86
+      }
+    },
+    {
+      "semana": "2026-11-30",
+      "data_execucao": "2026-12-01",
+      "gerado_em": "2026-12-01T13:23:36.453Z",
+      "origem": "radar",
+      "total_unidades": 47,
+      "resumo": {
+        "sem_influenciadora": 15,
+        "vencendo_30d": 28,
+        "sem_uso_30d": 59,
+        "vencidas_ativas": 6,
         "sem_data_termino": 34,
         "duplicados": 3,
         "influenciadoras_ativas": 86
